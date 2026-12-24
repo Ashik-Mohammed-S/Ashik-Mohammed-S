@@ -4,6 +4,21 @@ Target direction: GenAI / Applied AI Engineering, supported by retail finance,
 data engineering and evaluated NLP work. Professional experience is distinct from
 independent public portfolio projects.
 
+## AnalystAI · Retail decision support
+
+[Open the live app](https://ashik-mohammed-s.github.io/Marginlens/) · [Browse code and methodology](https://github.com/Ashik-Mohammed-S/Marginlens/tree/feature/analystai/analystai) · [Download Power BI and Excel reports](https://ashik-mohammed-s.github.io/Marginlens/reports.html)
+
+| Decision | What to try |
+| --- | --- |
+| [Which buyers might stop ordering?](https://ashik-mohammed-s.github.io/Marginlens/churn.html) | Compare five cutoffs on a 13-week historical test. A 65% cutoff identified 557 of 989 inactive buyers and flagged 313 who bought again. |
+| [Which products could be paired?](https://ashik-mohammed-s.github.io/Marginlens/customers.html) | Explore five customer groups, change margin assumptions and compare product associations with the overall buying rate. |
+| [What should we reorder?](https://ashik-mohammed-s.github.io/Marginlens/inventory.html) | Change the budget, stock and unit costs. Stress-test the proposed purchase against a 20% drop in demand. |
+| [How accurate is the market forecast?](https://ashik-mohammed-s.github.io/Marginlens/market.html) | Inspect the EU retail forecast and historical errors alongside the product-level analysis. |
+
+The churn study uses historical UCI Online Retail purchases across 20 products. A 26-week observation period precedes each prediction. Inactivity means no qualifying purchase during the next 13 weeks. ROC-AUC improved from 0.632 for recency alone to 0.706 for logistic regression. The model overestimated risk in the upper bands. A controlled trial would be needed to measure whether reminders help.
+
+[Open the churn report in Power BI](https://ashik-mohammed-s.github.io/Marginlens/AnalystAI-Churn.pbix) · [Download the editable project](https://ashik-mohammed-s.github.io/Marginlens/AnalystAI-Churn.zip)
+
 ## Applied AI and NLP
 
 1. [Retail Finance Evidence Copilot](https://github.com/Ashik-Mohammed-S/Project):

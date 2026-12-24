@@ -5,10 +5,16 @@ building toward **GenAI / Applied AI Engineer** roles. My background combines
 retail finance analytics, SQL, Python, cloud data pipelines and BI. I focus on
 AI systems whose data, evaluation and limitations can be inspected.
 
-[LinkedIn](https://www.linkedin.com/in/ashik-mohammed-s-348016210) ·
+[LinkedIn](https://www.linkedin.com/in/ashik5/) ·
 [Email](mailto:ashikmohammeds@outlook.com) · [Project index](PORTFOLIO.md)
 
-## Start with these projects
+## Featured project · [AnalystAI](https://ashik-mohammed-s.github.io/Marginlens/)
+
+**Who should receive a retention reminder?** I built a [churn dashboard](https://ashik-mohammed-s.github.io/Marginlens/churn.html) that lets you change the risk threshold and see how many buyers you would reach or miss. On 2,017 buyers in a later test period, logistic regression scored **0.706 ROC-AUC** versus **0.632** for purchase recency alone. It overestimated inactivity in the highest risk bands.
+
+[Customer segments](https://ashik-mohammed-s.github.io/Marginlens/customers.html) · [Inventory planning](https://ashik-mohammed-s.github.io/Marginlens/inventory.html) · [EU retail forecast](https://ashik-mohammed-s.github.io/Marginlens/market.html) · [Power BI and Excel downloads](https://ashik-mohammed-s.github.io/Marginlens/reports.html) · [Python, SQL and tests](https://github.com/Ashik-Mohammed-S/Marginlens/tree/feature/analystai/analystai)
+
+## More projects
 
 | Project | What to review | Evidence and status |
 | --- | --- | --- |
