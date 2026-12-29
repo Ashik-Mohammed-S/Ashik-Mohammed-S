@@ -14,6 +14,16 @@ AI systems whose data, evaluation and limitations can be inspected.
 
 [Customer segments](https://ashik-mohammed-s.github.io/Marginlens/customers.html) · [Inventory planning](https://ashik-mohammed-s.github.io/Marginlens/inventory.html) · [EU retail forecast](https://ashik-mohammed-s.github.io/Marginlens/market.html) · [Power BI and Excel downloads](https://ashik-mohammed-s.github.io/Marginlens/reports.html) · [Python, SQL and tests](https://github.com/Ashik-Mohammed-S/Marginlens/tree/feature/analystai/analystai)
 
+## Open source · [Retention Lift](https://github.com/Ashik-Mohammed-S/Marginlens/tree/main/retention_lift)
+
+I maintain a small Python tool for analysts running randomized retention campaigns. It answers a question the churn model leaves open. **Did sending the reminder earn enough to cover its cost?**
+
+In the synthetic example, a coupon gets the highest click rate (30.4%) and loses an estimated £1,200. The tool compares buyers with a randomized holdout and shows how much uncertainty remains. It runs offline with Python 3.10+ and uses only aggregate counts.
+
+[Run the example](https://github.com/Ashik-Mohammed-S/Marginlens/tree/main/retention_lift#run-in-two-minutes) · [Inspect the tests](https://github.com/Ashik-Mohammed-S/Marginlens/blob/main/retention_lift/test_retention_lift.py) · [Review CSV support](https://github.com/Ashik-Mohammed-S/Marginlens/pull/21)
+
+Contributions welcome. An independent check of the interval for small groups would be particularly useful. Please use invented counts in examples. The MIT licence covers the Retention Lift directory only.
+
 ## More projects
 
 | Project | What to review | Evidence and status |
